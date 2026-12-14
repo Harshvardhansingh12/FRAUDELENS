@@ -1,0 +1,90 @@
+{
+  "model_version": "fraudlens-tfidf-v1.1.0",
+  "selected_model": "logistic_regression",
+  "trained_at": "2026-12-14T13:43:30.389701+00:00",
+  "validation_comparison": {
+    "logistic_regression": {
+      "cv_f1_mean": 0.9354,
+      "cv_f1_std": 0.0315,
+      "validation": {
+        "accuracy": 0.9905,
+        "precision": 0.969,
+        "recall": 0.9542,
+        "f1_score": 0.9615,
+        "roc_auc": 0.9922
+      }
+    },
+    "multinomial_nb": {
+      "cv_f1_mean": 0.9347,
+      "cv_f1_std": 0.0259,
+      "validation": {
+        "accuracy": 0.9828,
+        "precision": 0.952,
+        "recall": 0.9084,
+        "f1_score": 0.9297,
+        "roc_auc": 0.9861
+      }
+    },
+    "random_forest": {
+      "cv_f1_mean": 0.8944,
+      "cv_f1_std": 0.0491,
+      "validation": {
+        "accuracy": 0.9752,
+        "precision": 0.9817,
+        "recall": 0.8168,
+        "f1_score": 0.8917,
+        "roc_auc": 0.9934
+      }
+    }
+  },
+  "uci_held_out_test": {
+    "sample_count": 1043,
+    "accuracy": 0.9914,
+    "precision": 0.9932,
+    "recall": 0.9481,
+    "f1_score": 0.9701,
+    "roc_auc": 0.9974,
+    "false_positive_rate": 0.0011,
+    "false_negative_rate": 0.0519,
+    "confusion_matrix": {
+      "tn": 888,
+      "fp": 1,
+      "fn": 8,
+      "tp": 146
+    },
+    "cross_split_near_duplicates_ge_0_80": 8
+  },
+  "supplementary_fraud_test": {
+    "sample_count": 12,
+    "accuracy": 0.9167,
+    "precision": 0.8889,
+    "recall": 1.0,
+    "f1_score": 0.9412,
+    "roc_auc": 1.0,
+    "false_positive_rate": 0.25,
+    "false_negative_rate": 0.0,
+    "confusion_matrix": {
+      "tn": 3,
+      "fp": 1,
+      "fn": 0,
+      "tp": 8
+    }
+  },
+  "multilingual_slice_test": {
+    "sample_count": 5,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "confusion_matrix": {
+      "tn": 2,
+      "fp": 0,
+      "fn": 0,
+      "tp": 3
+    },
+    "disclosure": "Small curated sample size; not statistically validated across broad Hindi/Hinglish fraud distributions."
+  }
+}

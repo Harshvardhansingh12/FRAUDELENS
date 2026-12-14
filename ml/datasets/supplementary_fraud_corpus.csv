@@ -1,0 +1,51 @@
+text,label,category,language,source
+URGENT: Your SBI YONO account will be suspended within 2 hours due to incomplete KYC. Update PAN & OTP at http://sbi-kyc-verify.top/login,1,fake_kyc,en,supplementary_curated
+Dear customer your HDFC netbanking KYC expired today. Click bit.ly/hdfc-kyc-update and enter OTP to avoid account block.,1,fake_kyc,en,supplementary_curated
+Aadhaar card update alert: Your PAN-Aadhaar link is deactivated. Pay Rs 50 verification fee at http://uidai-help-desk.xyz,1,fake_kyc,en,supplementary_curated
+Electricity bill overdue! Your power connection will be disconnected tonight at 9:30 PM. Call our officer 9876543210 immediately.,1,impersonation,en,supplementary_curated
+TRAI Notice: Your mobile SIM will be blocked in 2 hours for abnormal usage. Press 1 or verify KYC via http://trai-sim-kyc.click,1,fake_kyc,en,supplementary_curated
+"Congratulations! You are selected for Work From Home Data Entry job Rs 45,000/month. Pay refundable Rs 1,999 registration fee on WhatsApp.",1,job_scam,en,supplementary_curated
+"Amazon Hiring Part-Time Online Task! Earn Rs 3,000-5,000 daily liking YouTube videos. Deposit Rs 1,000 security fee to unlock VIP tasks.",1,job_scam,en,supplementary_curated
+"Urgent Hiring: Guaranteed MNC placement without interview. Send Aadhaar, PAN and Rs 2,500 laptop processing fee to hr.jobs.verify@gmail.com",1,job_scam,en,supplementary_curated
+"Offer Letter Confirmed! Pay Rs 1,499 training kit fee via UPI within 1 hour to confirm joining in TCS remote team.",1,job_scam,en,supplementary_curated
+"Get guaranteed Rs 50,000/month typing job from home. Zero skills needed, pay Rs 750 ID card activation charge today.",1,job_scam,en,supplementary_curated
+"You won Rs 25,000 Google Pay cashback! Open your UPI app, accept the collect request and enter your UPI PIN to receive money.",1,upi_scam,en,supplementary_curated
+"OLX Buyer: I am sending Rs 8,000 advance. Scan this QR code and enter your UPI PIN to credit the amount into your bank account.",1,upi_scam,en,supplementary_curated
+"Customer Care Refund: Your failed Flipkart refund of Rs 2,499 is ready. Share OTP and approve PhonePe collect request of Rs 2,499.",1,upi_scam,en,supplementary_curated
+"Congratulations! Your Paytm KYC cashback of Rs 5,000 is pending. Enter UPI PIN on the linked request to claim before midnight.",1,upi_scam,en,supplementary_curated
+"Dear user, your parcel from India Post could not be delivered due to incomplete address. Pay Rs 25 customs re-delivery charge at http://indiapost-track-fee.shop",1,phishing,en,supplementary_curated
+Security Alert: Unusual sign-in detected on your PayPal account. Verify your password and card CVV within 30 minutes at http://192.168.10.22/paypal-login,1,phishing,en,supplementary_curated
+"IT Department Refund Approved: Rs 18,450 tax refund pending. Submit bank account number, IFSC, and ATM PIN at http://incometax-refund-portal.buzz",1,phishing,en,supplementary_curated
+Microsoft Account Notice: Your mailbox storage is full and incoming emails are paused. Re-verify credentials at http://webmail-login-verify.icu,1,phishing,en,supplementary_curated
+"Join our Telegram VIP Crypto Signals group! Guaranteed 300% profit in 48 hours. Minimum deposit Rs 5,000 via UPI.",1,investment_scam,en,supplementary_curated
+"SEBI Registered Insider Tip: Double your stock investment in 7 days risk-free. Transfer Rs 10,000 to join institutional pool.",1,investment_scam,en,supplementary_curated
+"Instant Loan Approved Rs 2,00,000 in 5 minutes without CIBIL! Pay Rs 1,299 processing charge first via QR code.",1,investment_scam,en,supplementary_curated
+"KBC Lottery Winner! Aapka number Rs 25 lakh jeeta hai. Claim karne ke liye Rs 5,000 processing fee turant transfer karein.",1,lottery_scam,hinglish,supplementary_curated
+Aapka bank account aaj raat band ho jayega kyunki KYC update nahi hua. Turant link par click karke OTP aur PAN share karein.,1,fake_kyc,hinglish,supplementary_curated
+Ghar baithe roz 4000 kamayein! Part time job ke liye abhi Rs 999 registration fee bhejo WhatsApp par.,1,job_scam,hinglish,supplementary_curated
+"Bhaiya aapke UPI par Rs 3,000 cashback aaya hai, receive karne ke liye QR scan karke apna UPI PIN daalo.",1,upi_scam,hinglish,supplementary_curated
+आपका बैंक खाता केवाईसी न होने के कारण आज बंद हो जाएगा। तुरंत लिंक पर क्लिक करके ओटीपी दर्ज करें।,1,fake_kyc,hi,supplementary_curated
+बधाई हो! आपने लॉटरी में 10 लाख रुपये जीते हैं। इनाम पाने के लिए अभी 2500 रुपये शुल्क जमा करें।,1,lottery_scam,hi,supplementary_curated
+घर बैठे पार्ट टाइम नौकरी से रोज 3000 कमाएं। जॉइनिंग के लिए पहले 1500 रुपये रजिस्ट्रेशन फीस भेजें।,1,job_scam,hi,supplementary_curated
+कैशबैक प्राप्त करने के लिए इस क्यूआर कोड को स्कैन करें और अपना यूपीआई पिन दर्ज करें।,1,upi_scam,hi,supplementary_curated
+"आपका बिजली कनेक्शन आज रात काट दिया जाएगा, तुरंत दिए गए नंबर पर कॉल करके भुगतान करें।",1,impersonation,hi,supplementary_curated
+Your order #408-9214451 from Amazon is out for delivery today. Share delivery PIN 4821 only with the delivery partner at your doorstep.,0,legitimate,en,supplementary_curated
+"Hi team, please find the Q4 sprint retrospective notes attached. Let us meet at 3 PM IST tomorrow on Google Meet.",0,legitimate,en,supplementary_curated
+"SBI Alert: INR 1,250.00 debited from A/c XX4321 on 14-Dec-26 via UPI. If not done by you, call 1800111109 immediately.",0,legitimate,en,supplementary_curated
+Thank you for interviewing with Acme Tech. Our recruiter will send the formal offer letter from careers@acmetech.com with zero fees.,0,legitimate,en,supplementary_curated
+Reminder: Your dentist appointment is confirmed for Friday at 11:00 AM. Reply YES to confirm or call the clinic reception.,0,legitimate,en,supplementary_curated
+Your IRCTC ticket PNR 4521897631 is confirmed. Coach B2 Seat 34. Have a safe journey.,0,legitimate,en,supplementary_curated
+"Weekly Security Digest: Never share your OTP, UPI PIN, or password with anyone claiming to be bank support.",0,legitimate,en,supplementary_curated
+"Salary credited: INR 68,500.00 deposited to your salary account XX8812 for December 2026.",0,legitimate,en,supplementary_curated
+"Hey, are we still meeting at the coffee shop near Indiranagar Metro at 6 PM?",0,legitimate,en,supplementary_curated
+Your GitHub pull request #142 passed all CI checks and was merged into main.,0,legitimate,en,supplementary_curated
+HDFC Bank: Never enter your UPI PIN to receive money. You only need a PIN when sending funds.,0,legitimate,en,supplementary_curated
+"Kal subah 10 baje college project review hai, slides ready rakhna aur repo push kar dena.",0,legitimate,hinglish,supplementary_curated
+"Bhai dinner ke baad call karna, notes share karne hain exam preparation ke liye.",0,legitimate,hinglish,supplementary_curated
+Aapka broadband bill Rs 799 successfully paid ho gaya hai. Receipt official app mein available hai.,0,legitimate,hinglish,supplementary_curated
+आपका ऑर्डर आज डिलीवरी के लिए निकल चुका है। कृपया आधिकारिक ऐप पर स्थिति देखें।,0,legitimate,hi,supplementary_curated
+"कल सुबह 11 बजे टीम मीटिंग निर्धारित है, कृपया समय पर जुड़ें।",0,legitimate,hi,supplementary_curated
+आपका मासिक बिजली बिल सफलतापूर्वक जमा हो गया है। रसीद पोर्टल से डाउनलोड करें।,0,legitimate,hi,supplementary_curated
+कृपया ध्यान दें: बैंक कभी भी फोन या एसएमएस के माध्यम से आपका ओटीपी या पिन नहीं मांगता।,0,legitimate,hi,supplementary_curated
+Thank you for registering for the Cybersecurity Awareness Workshop on Saturday at 4 PM.,0,legitimate,en,supplementary_curated
+Invoice #INV-2026-091 for your cloud subscription has been generated in your billing portal.,0,legitimate,en,supplementary_curated
